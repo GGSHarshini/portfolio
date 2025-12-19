@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="navbar">
+        <h2 class="logo">Portfolio</h2>
+        <ul id="menuList" class="menu">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="home-text">
+      <h1>Hello,</h1>
+      <h1> I'm <span>Gudupuru Gnana Sri Harshini</span></h1>
+      <h2>Frontend Developer | Python | React</h2>
+      <p>I design and build modern, responsive and beautiful websites.</p>
+      <br><br>
+      <a href="resume.pdf" class="btn-resume" target="_blank">
+        <i class="fa-solid fa-file-pdf"></i> View Resume
+      </a>
+
+    </div>
+
+    <div class="home-img">
+      <img src="photo portfolio.jpeg" alt="My Photo">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2 class="heading">About Me</h2>
+    <br>
+    <p>
+      I am an enthusiastic developer, passionate about UI design, frontend 
+      development and building innovative web applications.I have hands-on experience in Full Stack Development, AI/ML, and Embedded Systems through internships and projects, including React.js applications and Arduino-based IoT solutions.
+    </p>
+
+    <div class="social-links">
+      <a href="https://github.com/GGSHarshini" target="_blank">
+          <i class="fa-brands fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/gudupuru-gnana-sri-harshini-52849a27b" target="_blank">
+          <i class="fa-brands fa-linkedin"></i>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2 class="heading">My Projects</h2>
+
+  <div class="project-container">
+
+    <!-- Project 1 -->
+    <div class="card card1">
+      <h3>Jewellery Website</h3>
+      <p>React + Postman API</p>
+      <button class="project-btn" onclick="openModal('modal1')">View Details</button>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="card card2">
+      <h3>Plant Watering System</h3>
+      <p>Arduino + Bluetooth</p>
+      <button class="project-btn" onclick="openModal('modal2')">View Details</button>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="card card3">
+      <h3>LCD Data Display</h3>
+      <p>Arduino Nano + LCD</p>
+      <button class="project-btn" onclick="openModal('modal3')">View Details</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- MODALS -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal1')">&times;</span>
+    <img src="jewellery.jpeg" alt="Jewellery Project">
+    <h3>Jewellery Website</h3>
+    <p>A fully responsive jewellery e-commerce website built with React.js. Integrated Postman APIs to fetch product data dynamically. Features include product filtering, cart functionality, and smooth UI animations.</p>
+  </div>
+</div>
+
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal2')">&times;</span>
+    <img src="plant.jpeg" alt="Plant Watering Project">
+    <h3>Plant Watering System</h3>
+    <p>Bluetooth-controlled plant watering system using Arduino UNO. Users can water plants remotely using a mobile app. Includes sensor monitoring and automation for smart irrigation.</p>
+  </div>
+</div>
+
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('modal3')">&times;</span>
+    <img src="display-text.jpg" alt="LCD Data Display Project">
+    <h3>LCD Data Display</h3>
+    <p>Arduino Nano project displaying sensor data on an LCD screen. Provides real-time monitoring with clear visual interface and efficient power management.</p>
+  </div>
+</div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+
+    <h2 class="heading">Contact</h2>
+
+    <div class="contact-details">
+
+        <!-- Email -->
+        <a href="mailto:ggnanasriharshini@gmail.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Email: ggnanasriharshini@gmail.com</span>
+        </a>
+
+        <!-- WhatsApp Phone -->
+        <a href="https://wa.me/917396465359" target="_blank" class="contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp: +91 7396465359</span>
+        </a>
+
+    </div>
+  </section>
+
+
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Gudupuru Gnana Sri Harshini | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
